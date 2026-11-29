@@ -58,12 +58,6 @@ A bank's credit card risk team needs two answers before its monthly portfolio re
 | Medium | 8,203 | 27.3% | 20.3% | 25.2% |
 | High | 4,764 | 15.9% | 61.0% | 43.8% |
 
-## Visuals
-![Data quality exceptions](images/01_data_quality_exceptions.png)
-![Default rate drivers](images/02_default_rate_drivers.png)
-![Monthly delinquency trend](images/03_monthly_delinquency_trend.png)
-![Correlation with default](images/04_correlation_with_default.png)
-![Risk segments](images/05_risk_segments.png)
 
 ## Recommendations for the risk team
 - Use the **latest repayment status** as the first trigger for collections calls: clients 2+ months late default at ~70%, five times the on-time rate.
